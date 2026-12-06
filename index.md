@@ -5,6 +5,5 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+
+I am a Mechanical Engineering student and Meinig Scholar at Cornell University with interests in mechanical design, aerospace, and advanced engineering systems. As a member of Cornell Baja Racing, I work on suspension design, finite element analysis, structural optimization, and manufacturing. I am currently seeking Summer 2027 engineering internship opportunities to further develop my technical skills and contribute to challenging engineering projects.
