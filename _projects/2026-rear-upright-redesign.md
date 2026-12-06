@@ -1,5 +1,5 @@
-
 ---
+
 layout: project
 title: Cornell Baja Racing - TG23 Rear Upright Redesign
 description: Mechanical design, structural analysis, and suspension integration for a competitive off-road racing vehicle.
